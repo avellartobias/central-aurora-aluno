@@ -1,0 +1,20 @@
+{
+  "unidade": "Aurora",
+  "categorias": [
+    {
+      "codigo": "TEC",
+      "nome": "Apoio técnico",
+      "responsavel": "Mesa de suporte"
+    },
+    {
+      "codigo": "SAL",
+      "nome": "Salas e eventos",
+      "responsavel": "Recepção"
+    },
+    {
+      "codigo": "MAT",
+      "nome": "Materiais",
+      "responsavel": "Almoxarifado"
+    }
+  ]
+}

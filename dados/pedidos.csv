@@ -1,0 +1,13 @@
+protocolo,titulo,categoria,impacto,prazo,status,resolucao
+A001,Reativar terminal do balcão,TEC,equipe,2026-12-11,aberto,
+A002,Reservar projetor da visita,SAL,individual,2026-12-08,aberto,
+A003,Repor crachás do turno,MAT,equipe,,aberto,
+A004,Restaurar tela da sala azul,TEC,equipe,2026-12-11,aberto,
+A005,Separar adaptador para visita,MAT,individual,,aberto,
+A006,Reabrir sala de treinamento,SAL,equipe,2026-12-09,aberto,
+A007,Configurar acesso ao painel,TEC,individual,2026-12-08,aberto,
+A008,Entregar kit da recepção,MAT,equipe,2026-12-07,concluido,Kit entregue no balcão.
+A009,Preparar sala sul,SAL,individual,,concluido,
+A010,Restaurar leitor de etiquetas,TEC,equipe,,concluido,Leitor substituído.
+A011,"Separar cabos, pilhas e etiquetas",MAT,equipe,2026-12-10,aberto,
+A012,Ajustar câmera da sala verde,TEC,individual,2026-12-07,concluido,

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+local/
+*.sqlite3
+/.venv/
+/apostila/
+/facilitacao/
+/Planejamento/
+*.pdf
+*.pptx
+*.bundle
