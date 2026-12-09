@@ -2,6 +2,10 @@
 
 Na Central Aurora, o analista de triagem precisa comparar pedidos em canais diferentes, e o solicitante volta a perguntar o que aconteceu. A tarefa prioritária do piloto é ordenar a fila e devolver uma resolução consultável. Identifique entradas, saída esperada, ponto de falha e medida inicial no [acordo](trabalho/acordo.md). Depois compare os dois chamados. O que vem primeiro, recuperar o computador usado pela recepção ou reservar o projetor para a demonstração de amanhã? A base traz duas entrevistas, 12 pedidos fictícios e uma aplicação Python que já registra protocolos.
 
+## Material do participante
+
+Abra a [Apostila do aluno](docs/Central-Aurora-Apostila-do-Aluno.pdf) para percorrer o caso com comandos, prompts e critérios de conferência. Se recebeu o ZIP, extraia-o e abra a pasta que contém este README. A primeira página explica como iniciar o histórico Git para acompanhar o diff.
+
 ## Primeira execução
 
 Em **Code → HTTPS**, copie a URL deste repositório. Em uma pasta de sua escolha, execute `git clone URL_COPIADA aurora-lab`, substituindo `URL_COPIADA` pelo endereço. Entre na pasta com `cd aurora-lab`. Abra essa mesma pasta no Codex para o exercício. Você precisa de Git, navegador e Python 3.10 ou superior com SQLite. A aplicação usa a biblioteca padrão do Python.

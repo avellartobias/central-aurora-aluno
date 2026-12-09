@@ -1,5 +1,5 @@
 # Handoff do turno
-**Participante:** ____  •  **Origem da evidência:** execução local / tela compartilhada de Tobias. Se alternou, indique a origem em cada linha.
+**Participante:** ____  •  **Origem da evidência:** execução local. Registre o comando ou a tela que sustentou cada decisão.
 
 | Critério | Comando ou ação | Resultado observado e protocolo | Aceito por |
 |---|---|---|---|
@@ -12,7 +12,7 @@
 
 **Piloto.** Aceitar / devolver com ajustes: ____. Pendência e responsável: ____. Qual medida coletar durante um turno real? ____.
 
-**Para registrar no chat:** aceito/devolvo · protocolo · evidência · origem.
+**Resumo para compartilhar com a equipe:** aceito/devolvo · protocolo · evidência · origem.
 
 ## Avaliação humana de respostas de IA
 
@@ -27,7 +27,7 @@ Revisor responsável: _____. Se houver erro, trecho a corrigir e caso a repetir:
 
 ## Piloto no projeto em andamento
 
-**Preencha ao vivo em uma linha.** Próximo ticket ou etapa recorrente ____ · motivo observado de devolução ou espera ____ · passo delegado ao Codex ____ · quem aprova ____.
+**Descreva sua aplicação em uma linha.** Próximo ticket ou etapa recorrente ____ · motivo observado de devolução ou espera ____ · passo delegado ao Codex ____ · quem aprova ____.
 
 **Exemplo para o próximo ticket.** A devolução de QA aconteceu porque ____. Dado ____, quando ____, então ____. Quem confirma essa interpretação: ____. Inclua o esforço de especificação e revisão no custo do piloto.
 
