@@ -1,6 +1,6 @@
 # Central Aurora · laboratório de Agentic Engineering com Codex
 
-Qual pedido de suporte deve vir primeiro, o projetor para uma visita ou o terminal que parou uma equipe? Você recebe duas entrevistas, um recorte de 12 pedidos fictícios e uma aplicação Python que já abre e consulta protocolos. O exercício consiste em descobrir a regra com Operações, implementá-la e demonstrar o resultado.
+Na Central Aurora, o analista de triagem precisa comparar pedidos em canais diferentes, e o solicitante volta a perguntar o que aconteceu. A tarefa prioritária do piloto é ordenar a fila e devolver uma resolução consultável. Identifique entradas, saída esperada, ponto de falha e medida inicial no [acordo](trabalho/acordo.md). Depois compare os dois chamados. O que vem primeiro, recuperar o computador usado pela recepção ou reservar o projetor para a demonstração de amanhã? A base traz duas entrevistas, 12 pedidos fictícios e uma aplicação Python que já registra protocolos.
 
 ## Primeira execução
 
@@ -23,7 +23,7 @@ No Windows, você pode usar `py -3` no lugar de `python`. No macOS ou Linux, use
 
 O primeiro início do servidor importa os dados para `local/aurora.sqlite3`. Para ensaiar com dados novos, escolha um nome de banco ainda livre, por exemplo `python -m app.servidor --banco local/ensaio.sqlite3 --porta 8766`, e abra http://127.0.0.1:8766. Para conferir a persistência, repita o comando com o mesmo nome de banco.
 
-## Como o laboratório se aplica a Data & AI
+## Consulte o histórico como solicitante
 
 Depois de verificar a persistência, abra o CSV e a seção de avaliação em [trabalho/handoff.md](trabalho/handoff.md). Anote o que A008 e A009 permitem afirmar. Pergunte ao Codex como cada chamado foi resolvido. Compare as duas respostas com a fonte e decida se aceita ou devolve cada uma. Um chamado concluído pode ter a resolução vazia. Nesse caso, o assistente deve indicar que falta o registro da ação.
 

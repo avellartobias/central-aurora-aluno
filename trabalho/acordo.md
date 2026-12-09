@@ -1,6 +1,18 @@
 # Acordo de aceite individual
 Participante: ____  •  Fonte da decisão da coordenadora: [registro de Operações](../requisitos/decisao-operacoes.md), para consultar no refinamento.
 
+## Escolha da melhoria
+
+Compare os fluxos em que o cliente relata espera ou retrabalho. Escolha com Operações uma tarefa manual recorrente cuja melhoria tenha efeito visível para quem recebe a entrega.
+
+| Pergunta | Registro do piloto |
+|---|---|
+| Quem sente a dor e em qual etapa? | |
+| Que tarefa se repete e por que ela merece prioridade? | |
+| Quais dados precisam entrar? Que saída o solicitante deve receber? | |
+| Em que ponto a entrega pode falhar? Como observar essa falha? | |
+| Qual indicador medir antes e depois? Quais turnos ou entregas são comparáveis? | |
+
 | Item | Evidência (arquivo, trecho ou ID) | Decisão humana | Exemplo e resultado esperado |
 |---|---|---|---|
 | RF02 · impacto versus prazo | | | |
