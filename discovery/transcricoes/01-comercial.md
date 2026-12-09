@@ -1,9 +1,9 @@
 # Entrevista com Comercial · 18 de novembro
-Participantes fictícios: Iara (produto) e Davi (comercial). Trechos transcritos da simulação.
+Participantes fictícios: Iara (produto) e Davi (consultor comercial responsável pelas demonstrações para clientes). Trechos transcritos da simulação.
 
 **00:20 · Iara** — Me mostra como você pediu ajuda na última demonstração?
 
-**00:43 · Davi** — Mandei “preciso do projetor amanhã” no chat. A Bia respondeu com um joinha. Cheguei na sala sem saber se ela tinha só lido ou se o projetor já estava lá. Abri de novo por e-mail.
+**00:43 · Davi** — Mandei “preciso do projetor amanhã” no chat. O Roberto, analista de triagem, respondeu com um joinha. Cheguei na sala sem saber se ele tinha só lido ou se o projetor já estava lá. Abri de novo por e-mail.
 
 **02:10 · Iara** — E se você pudesse consultar uma coisa depois de enviar?
 

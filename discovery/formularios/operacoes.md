@@ -1,5 +1,5 @@
 # Formulário preenchido · Equipe de triagem
-| Campo | Resposta de Bia |
+| Campo | Resposta de Roberto, analista de triagem |
 |---|---|
 | Atividade | Escolher o próximo pedido e devolver uma resposta ao solicitante. |
 | Responsável pela decisão | Coordenadora de Operações. |

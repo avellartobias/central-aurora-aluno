@@ -9,7 +9,7 @@ Participante: ____  •  Fonte da decisão da coordenadora: [registro de Operaç
 
 **Especificação de RF03 · preencha após a decisão de Operações**
 
-Dado um pedido no estado ____ e com protocolo ____, quando Bia tentar concluí-lo com três espaços, então a mensagem deverá indicar ____ e o pedido deverá permanecer ____. Com uma resolução válida, espero ____.
+Dado um pedido no estado ____ e com protocolo ____, quando Roberto tentar concluí-lo com três espaços, então a mensagem deverá indicar ____ e o pedido deverá permanecer ____. Com uma resolução válida, espero ____.
 
 Teste de aceite que verifica a regra: ____. Como vou conferir o mesmo protocolo no navegador: ____.
 

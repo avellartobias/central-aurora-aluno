@@ -1,5 +1,5 @@
 # Piloto da Central Aurora
-**Patrocinadora:** Coordenadora de Operações da unidade. **Usuários:** solicitante e analista de triagem. A unidade fictícia Aurora recebe pedidos de apoio técnico, salas e materiais em canais dispersos. A coordenadora quer decidir se uma fila compartilhada merece um piloto de um turno.
+**Patrocinadora:** Coordenadora de Operações do centro de demonstrações. **Usuários:** solicitante e analista de triagem. A Central Aurora atende os funcionários de um centro de demonstrações de software de gestão de estoque. Os pedidos de apoio técnico, salas e materiais chegam por chat e e-mail. Roberto, analista de triagem, recebe e encaminha os chamados. Davi, consultor comercial, prepara demonstrações para clientes. No A001, o computador do balcão parou e a recepção não consegue registrar visitantes. No A002, Davi precisa de um projetor para mostrar amanhã como registrar a entrada de mercadorias. A coordenadora quer decidir se uma fila compartilhada merece um piloto de um turno.
 
 | ID | Necessidade acordada | Como observar |
 |---|---|---|
