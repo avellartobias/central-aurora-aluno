@@ -23,6 +23,10 @@ No Windows, você pode usar `py -3` no lugar de `python`. No macOS ou Linux, use
 
 O primeiro início do servidor importa os dados para `local/aurora.sqlite3`. Para ensaiar com dados novos, escolha um nome de banco ainda livre, por exemplo `python -m app.servidor --banco local/ensaio.sqlite3 --porta 8766`, e abra http://127.0.0.1:8766. Para conferir a persistência, repita o comando com o mesmo nome de banco.
 
+## Como o laboratório se aplica a Data & AI
+
+Depois de verificar a persistência, abra o CSV e a seção de avaliação em [trabalho/handoff.md](trabalho/handoff.md). Anote o que A008 e A009 permitem afirmar. Pergunte ao Codex como cada chamado foi resolvido. Compare as duas respostas com a fonte e decida se aceita ou devolve cada uma. Um chamado concluído pode ter a resolução vazia. Nesse caso, o assistente deve indicar que falta o registro da ação.
+
 ## Aplicação no seu projeto
 
 Escolha um ticket que voltou de QA por uma dúvida de regra. Substitua as entrevistas por duas fontes do seu projeto e escolha um recorte de dados que possa usar. Identifique quem decide, formule um exemplo que distinga as interpretações e valide esse exemplo com a pessoa responsável. Use o acordo e o handoff para ligar a decisão a um teste e a uma evidência observável. Compare com mudanças anteriores de porte semelhante usando o aceite na primeira revisão, o tempo até o aceite e o custo por entrega aceita, incluindo o esforço de especificação e revisão.

@@ -18,3 +18,5 @@ Baseline do CSV: ____ de ____ concluídos têm resolução preenchida. IDs sem t
 Desenho em três linhas: onde a fila é calculada? Onde a conclusão é validada? Como os dados chegam à tela?
 
 Minha previsão antes do cartão: ____. O que a decisão esclareceu: ____. Plano conferido por ____ às ____.
+
+**Revisão antes do código.** Fonte que conferi pessoalmente: _____. Exemplo que distingue a regra aprovada de uma alternativa: _____. Decisão sobre o plano (aprovar ou devolver), motivo e responsável: _____.

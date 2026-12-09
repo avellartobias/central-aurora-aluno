@@ -14,6 +14,17 @@
 
 **Para registrar no chat:** aceito/devolvo · protocolo · evidência · origem.
 
+## Avaliação humana de respostas de IA
+
+Antes de consultar o Codex, abra A008 e A009 em dados/pedidos.csv. Para cada protocolo, escreva o que a fonte permite afirmar e quando o assistente deve informar que falta evidência. Depois copie a resposta recebida e registre sua decisão.
+
+| Protocolo | Resposta esperada a partir da fonte | Resposta observada | Aceitar ou devolver e por quê |
+|---|---|---|---|
+| A008 | | | |
+| A009 | | | |
+
+Revisor responsável: _____. Se houver erro, trecho a corrigir e caso a repetir: _____. Para um piloto real, que outros exemplos precisam entrar na avaliação? _____.
+
 ## Piloto no projeto em andamento
 
 **Preencha ao vivo em uma linha.** Próximo ticket ou etapa recorrente ____ · motivo observado de devolução ou espera ____ · passo delegado ao Codex ____ · quem aprova ____.
